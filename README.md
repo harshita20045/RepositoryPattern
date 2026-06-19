@@ -1,6 +1,5 @@
-🧠 1. BIG PICTURE — WHAT YOU BUILT
 
-You built a layered backend system with:
+built a layered backend system with:
 
 Client (Postman / Frontend)
         ↓
